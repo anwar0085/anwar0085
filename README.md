@@ -1,6 +1,6 @@
 # Hi, I'm Anwar 👋
 
-🚀 Web Developer | UI/UX Designer | Automation Tool Builder | Future DevOps Engineer
+Web Developer | UI/UX Designer | Automation Tool Builder | Future DevOps Engineer
 
 I build productivity tools, gaming platforms, and web applications.
 
@@ -27,4 +27,4 @@ I build productivity tools, gaming platforms, and web applications.
 
 ## 🌐 Connect With Me
 
-Portfolio coming soon 🚀
+Portfolio coming soon.
