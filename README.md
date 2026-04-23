@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Anwar 👋
 
-<!--
-**anwar0085/anwar0085** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Web Developer | UI/UX Designer | Automation Tool Builder | Future DevOps Engineer
 
-Here are some ideas to get you started:
+I build productivity tools, gaming platforms, and web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech Stack
+
+- HTML, CSS, JavaScript
+- Node.js
+- SQL
+- Figma / Webflow / Framer
+- Git & GitHub
+
+## 📦 Projects
+
+🔹 MyMouseShortcuts – Windows productivity shortcut tool  
+🔹 Fair11 – Gaming platform  
+🔹 AI Telegram Bot (in progress)
+
+## 📈 Currently Learning
+
+- SQL (Advanced)
+- DevOps workflow
+- GitHub automation
+- Web3 basics
+
+## 🌐 Connect With Me
+
+Portfolio coming soon 🚀
