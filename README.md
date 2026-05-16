@@ -1,30 +1,34 @@
 # Hi, I'm Anwar 👋
 
-Web Developer | UI/UX Designer | Automation Tool Builder | Future DevOps Engineer
+🚀 Full Stack Developer | UI/UX Designer | Founder at Ninetech | Future DevOps Engineer
 
-I build productivity tools, gaming platforms, and web applications.
+I build scalable web applications, AI-powered tools, gaming platforms, and automation systems focused on performance, user experience, and real-world business impact.
 
-## 🔧 Tech Stack
+## ⚡ Tech Stack
 
-- HTML, CSS, JavaScript
-- Node.js
-- SQL
-- Figma / Webflow / Framer
-- Git & GitHub
+* React.js / Next.js
+* Node.js / Express
+* SQL / MySQL
+* UI/UX Design (Figma, Framer, Webflow)
+* VPS Deployment & DevOps
+* AI & Automation Systems
+* Git & GitHub
 
-## 📦 Projects
+## 🚀 Featured Projects
 
-🔹 MyMouseShortcuts – Windows productivity shortcut tool  
-🔹 Fair11 – Gaming platform  
-🔹 AI Telegram Bot (in progress)
+* **Ninetech.cloud** — Creative Tech Agency Platform
+* **Fair11** — Gaming & Prediction Platform
+* **MyMouseShortcuts** — Windows Productivity Tool
+* **AI Telegram Automation Bot** — Smart automation assistant
 
-## 📈 Currently Learning
+## 📚 Currently Learning
 
-- SQL (Advanced)
-- DevOps workflow
-- GitHub automation
-- Web3 basics
+* Advanced Backend Architecture
+* DevOps & Cloud Infrastructure
+* Web3 & AI Integrations
+* System Design & Scalability
 
 ## 🌐 Connect With Me
 
-Portfolio coming soon.
+* Portfolio: https://ninetech.cloud
+* GitHub: https://github.com/anwar0085
